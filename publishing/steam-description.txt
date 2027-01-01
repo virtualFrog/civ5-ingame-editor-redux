@@ -1,0 +1,36 @@
+Change almost anything while you play, from one sidebar at the edge of the screen. Type "iron", click the map, there's your iron.
+
+Open it with [b]Ctrl + I[/b] or the IGE button in the top bar.
+
+This is a new interface for the [b]Ingame Editor[/b] by DonQuiche, based on [b]InGame Editor+[/b] (v47) by N.Core and axatin.
+
+[h1]What's in it[/h1]
+[list]
+[*][b]Terrain:[/b] terrain, features, resources, improvements, roads and rivers, with larger brushes, undo and redo.
+[*][b]Cities:[/b] found cities, add buildings and wonders, change population, religion and status, or take over a city.
+[*][b]Units:[/b] place any unit at any level. Heal, promote, teleport or remove the ones already there.
+[*][b]Empire:[/b] gold, culture, faith and more, and diplomacy between any two players.
+[*][b]Technologies and policies:[/b] add or remove them for any civilization.
+[*][b]Search[/b] across everything, and keys 1 to 9 for what you use most.
+[/list]
+
+[h1]How it works[/h1]
+Left-click the map to choose a tile, unit or city. Right-click to place what is in your hand. Ctrl + click copies what is already there. The bar near the top always tells you what the mouse does right now.
+
+[h1]Before you start[/h1]
+[list]
+[*]Turn off Ingame Editor and InGame Editor+. They can't run together with this one.
+[*]Save first. Only terrain changes can be undone.
+[*]Single player only.
+[*]Your saves don't depend on this mod.
+[*]I played with Terrain, Cities and Units in a real game with Brave New World. Empire, Technologies and Policies have only run in a simulation so far.
+[*]Made to work with Vox Populi 5.5.1, but not tried in the game yet. The same goes for EUI.
+[*]English and German are complete. In other languages the newest texts are in English.
+[/list]
+
+[h1]Found a bug?[/h1]
+Leave a comment with what you clicked and which other mods were on.
+
+The code is on [url=https://github.com/virtualFrog/civ5-ingame-editor-redux]GitHub[/url], under the GPL v3.
+
+New interface by nevi0. Translations by Ne Ko Chan, Yche2990, al Qamar, Emerald Viper, Error404, Zodiak69 and CJ_GOROH. Fan project, not affiliated with Firaxis Games or 2K.

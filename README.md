@@ -1,5 +1,7 @@
 # Ingame Editor Redux for Civilization V
 
+![Ingame Editor Redux](publishing/cover-square.jpg)
+
 Change terrain, units, cities, technologies, policies and diplomacy while you play, from one docked sidebar with a
 search.
 
