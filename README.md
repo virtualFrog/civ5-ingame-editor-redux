@@ -31,6 +31,8 @@ Drawn by the test bench with the game's artwork, not captured in a game.
 
 ## Install
 
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3867780136), or install it by hand:
+
 1. Download the zip from the [latest release](https://github.com/virtualFrog/civ5-ingame-editor-redux/releases/latest) and unzip it.
 2. Copy the folder `Ingame Editor Redux (v 3)` into `Documents\My Games\Sid Meier's Civilization 5\MODS`. Delete older versions of it there.
 3. Start the game and open *Mods*. Enable *Ingame Editor Redux*, and disable Ingame Editor and InGame Editor+.
@@ -90,6 +92,9 @@ The build needs PowerShell 7.
     .\build.ps1            # into build\
     .\build.ps1 -Install   # and into the game's MODS folder
     .\build.ps1 -Package   # and as a zip into dist\
+
+`publishing\publish.ps1` updates the Steam Workshop item without ModBuddy. It needs the Civilization V SDK and a
+`.civ5mod` package in `dist`, which is a 7z archive of the built folder's contents.
 
 New texts are in `mod/Localization/strings.txt`. Files starting with `_` are pieces that the build inserts.
 
