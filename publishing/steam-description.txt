@@ -23,7 +23,7 @@ Left-click the map to choose a tile, unit or city. Right-click to place what is 
 [*]Save first. Only terrain changes can be undone.
 [*]Single player only.
 [*]Your saves don't depend on this mod.
-[*]I played with Terrain, Cities and Units in a real game with Brave New World. Empire, Technologies and Policies have only run in a simulation so far.
+[*]All six tabs have run in a real game with Brave New World, together with InfoAddict.
 [*]Made to work with Vox Populi 5.5.1, but not tried in the game yet. The same goes for EUI.
 [*]English and German are complete. In other languages the newest texts are in English.
 [/list]

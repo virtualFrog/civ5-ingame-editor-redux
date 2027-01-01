@@ -4,11 +4,13 @@
 #   C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe -ExecutionPolicy Bypass -File publishing\publish.ps1 -Sdk <folder>
 # Without more it only checks. -Publish makes a new item that only its owner can see (with -Public: everybody); -Update <id> -Note <text>
 # replaces the file, title, description and picture of an item and leaves its visibility alone.
-param([Parameter(Mandatory)][string]$Sdk, [switch]$Publish, [switch]$Public, [uint64]$Update, [string]$Note)
+# -Update <id> -TextOnly replaces only the title and the description, so nobody has to download the mod again.
+param([Parameter(Mandatory)][string]$Sdk, [switch]$Publish, [switch]$Public, [uint64]$Update, [string]$Note, [switch]$TextOnly)
 $ErrorActionPreference = 'Stop'
 if ([IntPtr]::Size -ne 4) { throw 'Run this with the 32-bit Windows PowerShell.' }
 if ($Publish -and $Update) { throw 'Choose -Publish or -Update, not both.' }
-if ($Update -and -not $Note) { throw 'An update needs a -Note.' }
+if ($TextOnly -and -not $Update) { throw '-TextOnly needs -Update.' }
+if ($Update -and -not $Note -and -not $TextOnly) { throw 'An update needs a -Note.' }
 
 $title = 'Ingame Editor Redux'
 $tags = 'Gameplay', 'GodsAndKings', 'BraveNewWorld', 'Other'		# names that the SDK offers
@@ -51,7 +53,7 @@ try {
 	"own items made with the SDK: $($mine.GetTotalResultsCount()) $($mine.GetPublisherFileIds() -join ', ')"
 	if (-not ($Publish -or $Update)) { 'Only checked, nothing was uploaded.'; return }
 
-	foreach ($file in $package, $picture) {
+	foreach ($file in $(if (-not $TextOnly) { $package, $picture })) {
 		if ($storage.FileExists($file.Name)) { throw "$($file.Name) is already in the SDK's cloud folder. Look at it first." }
 		if (-not $storage.FileWrite($file.Name, [IO.File]::ReadAllBytes($file.FullName))) { throw "$($file.Name) could not be written to Steam Cloud." }
 		$cloud.Add($file.Name)
@@ -65,9 +67,11 @@ try {
 		Wait-Steam $answer 'publishing'
 	} else {
 		$request = $storage.CreatePublishedFileUpdateRequest($Update)
-		$accepted = $storage.UpdatePublishedFileFile($request, $package.Name) -and $storage.UpdatePublishedFilePreviewFile($request, $picture.Name) -and
-			$storage.UpdatePublishedFileTitle($request, $title) -and $storage.UpdatePublishedFileDescription($request, $text) -and
-			$storage.UpdatePublishedFileSetChangeDescription($request, $Note)
+		$accepted = $storage.UpdatePublishedFileTitle($request, $title) -and $storage.UpdatePublishedFileDescription($request, $text)
+		if (-not $TextOnly) {
+			$accepted = $accepted -and $storage.UpdatePublishedFileFile($request, $package.Name) -and
+				$storage.UpdatePublishedFilePreviewFile($request, $picture.Name) -and $storage.UpdatePublishedFileSetChangeDescription($request, $Note)
+		}
 		if (-not $accepted) { throw 'Steam refused to prepare the update.' }
 		$answer = $storage.CommitPublishedFileUpdate($request)
 		Wait-Steam $answer 'updating'

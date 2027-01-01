@@ -67,7 +67,7 @@ finds them. The options can show names beside all icons.
 ## Good to know
 
 - Changes are for good. Save first.
-- The Terrain, Cities and Units tabs have been used in a real game with Brave New World. Empire, Technologies and Policies have only run in the test bench so far.
+- All six tabs have run in a real game with Brave New World, together with InfoAddict.
 - The newest texts are in English and German; the other languages show them in English. Corrections are welcome.
 
 ## Other mods
