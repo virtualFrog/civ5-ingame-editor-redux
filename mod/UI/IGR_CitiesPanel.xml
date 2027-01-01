@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Released under GPL v3 -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT14" FontStyle="Shadow" ConsumeMouse="0" >
+<!--@INSTANCES-->
+	<Instance Name="ReligionInstance">
+		<Container ID="Row" Anchor="L,T" Size="400,28">
+			<Label ID="Name" Anchor="L,C" Offset="10,0" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Container Anchor="L,T" Offset="182,2" Size="80,24" ToolTip="">
+					<Grid Style="ScrollBar" Offset="18,0" Anchor="L,C" Size="44,18"/>
+					<EditBox ID="FollowersEditBox" Offset="22,0" Anchor="L,C" Size="38,16" Font="TwCenMT16" EditMode="1" NumberInput="1" MaxLength="2"/>
+					<Button ID="FollowersDown" Anchor="L,C" Style="ScrollBarLeft"/>
+					<Button ID="FollowersUp" Anchor="R,C" Style="ScrollBarRight"/>
+				</Container>
+			<GridButton ID="MinButton" Anchor="L,C" Offset="270,0" Size="56,24" Style="SmallButton" StateOffsetIncrement="0,0">
+				<Label Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_FOLLOWERS_MIN"/>
+			</GridButton>
+			<GridButton ID="MaxButton" Anchor="L,C" Offset="330,0" Size="56,24" Style="SmallButton" StateOffsetIncrement="0,0">
+				<Label Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_FOLLOWERS_MAX"/>
+			</GridButton>
+		</Container>
+	</Instance>
+	<Container ID="Container" Anchor="L,T" Size="440,600" Hidden="1">
+
+<!--@SCROLL-->
+				<Container ID="CityBlock" Anchor="L,T" Size="400,34" Hidden="1">
+					<Container Anchor="L,T" Size="240,34" ToolTip="TXT_KEY_IGR_CITY_NAME_TIP">
+						<Grid Anchor="L,C" Offset="6,0" Size="230,28" Style="GridBlack8"/>
+						<EditBox ID="CityNameBox" Anchor="L,C" Offset="16,0" Size="210,20" Font="TwCenMT18" EditMode="1" MaxLength="20"/>
+					</Container>
+					<Label Anchor="L,C" Offset="256,0" String="[ICON_CITIZEN]"/>
+				<Container Anchor="L,T" Offset="284,5" Size="96,24" ToolTip="TXT_KEY_IGR_CITY_POPULATION">
+					<Grid Style="ScrollBar" Offset="18,0" Anchor="L,C" Size="60,18"/>
+					<EditBox ID="PopulationEditBox" Offset="22,0" Anchor="L,C" Size="54,16" Font="TwCenMT16" EditMode="1" NumberInput="1" MaxLength="2"/>
+					<Button ID="PopulationDown" Anchor="L,C" Style="ScrollBarLeft"/>
+					<Button ID="PopulationUp" Anchor="R,C" Style="ScrollBarRight"/>
+				</Container>
+				</Container>
+				<Container ID="ReligionBlock" Anchor="L,T" Size="400,30" Hidden="1"/>
+<!--@SCROLLEND-->
+	</Container>
+</Context>

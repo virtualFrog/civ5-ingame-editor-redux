@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Released under GPL v3 -->
+<!-- Sizes that depend on the screen are set in IGR_Sidebar.lua from GetLayout() -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT14" FontStyle="Shadow" ConsumeMouse="0" >
+
+	<Instance Name="ToolInstance">
+		<Button ID="Button" Anchor="L,T" Size="74,86">
+			<Grid ID="Selected" Anchor="C,C" Size="74,86" Style="Grid9FrameGold" Hidden="1"/>
+			<ShowOnMouseOver>
+				<Grid Anchor="C,C" Size="70,82" Style="Grid9Highlight8"/>
+			</ShowOnMouseOver>
+			<Image ID="Icon" Anchor="C,T" Offset="0,2" Size="64,64" Texture="Art\IgrMenuIcons64.dds"/>
+			<Label ID="Name" Anchor="C,B" Offset="0,6" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+			<Label ID="Key" Anchor="R,T" Offset="7,5" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Stroke" String=""/>
+		</Button>
+	</Instance>
+
+	<Instance Name="FilterInstance">
+		<GridButton ID="Button" Anchor="L,T" Size="80,26" Style="SmallButton" StateOffsetIncrement="0,0">
+			<Grid ID="Selected" Anchor="C,C" Size="80,26" Style="GridBlue8" LSize="8,10" CSize="28,10" RSize="8,10" Hidden="1"/>
+			<Label ID="Label" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+		</GridButton>
+	</Instance>
+
+	<Box ID="Root" Anchor="L,T" Offset="0,28" Size="560,1000" Color="0,0,0,0" ConsumeMouse="1" ConsumeMouseOver="1">
+		<Grid ID="Frame" Anchor="L,T" Offset="0,-32" Size="560,1000" Style="Grid9DetailSix140"/>
+
+		<!-- Tools -->
+		<Container ID="Rail" Anchor="L,T" Offset="16,18" Size="76,900">
+			<Container ID="ToolList" Anchor="L,T" Size="76,600"/>
+		</Container>
+		<GridButton ID="OptionsButton" Anchor="L,B" Offset="16,50" Size="72,26" Style="SmallButton" StateOffsetIncrement="0,0">
+			<Label ID="OptionsLabel" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_OPTIONS"/>
+		</GridButton>
+		<GridButton ID="CollapseButton" Anchor="L,B" Offset="16,18" Size="72,26" Style="SmallButton" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_COLLAPSE_TIP">
+			<Label ID="CollapseLabel" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+		</GridButton>
+
+		<Container ID="Content" Anchor="L,T" Offset="98,0" Size="440,1000">
+
+			<!-- Civilization that is edited -->
+			<Button ID="PlayerButton" Anchor="L,T" Offset="0,14" Size="230,48" ToolTip="TXT_KEY_IGR_ACTIVE_PLAYER_BUTTON_HELP">
+				<Grid ID="PlayerBack" Anchor="C,C" Size="230,48" Style="GridBlack8" Color="255,255,255,170"/>
+				<ShowOnMouseOver>
+					<Grid ID="PlayerHover" Anchor="C,C" Size="230,48" Style="Grid9Highlight8"/>
+				</ShowOnMouseOver>
+				<Image ID="PlayerImage" Anchor="L,C" Offset="6,0" Size="45,45" Texture="Art\IgrNone64.dds"/>
+				<Label ID="PlayerLabel" Anchor="L,C" Offset="58,-9" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Label ID="PlayerSubLabel" Anchor="L,C" Offset="58,10" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+			</Button>
+			<Container ID="Commands" Anchor="R,T" Offset="0,8" Size="280,54">
+			<Button ID="GlanceButton" Anchor="L,T" Offset="8,0" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="0,0" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_GLANCE_AT_MAP_BUTTON_HELP">
+				<ShowOnMouseOver>
+					<Image Anchor="C,C" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="0,40"/>
+				</ShowOnMouseOver>
+				<Label Anchor="C,B" Offset="0,-13" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_LABEL_GLANCE"/>
+			</Button>
+			<Button ID="HomeButton" Anchor="L,T" Offset="64,0" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="40,0" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_CAMERA_BUTTON_HELP">
+				<ShowOnMouseOver>
+					<Image Anchor="C,C" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="40,40"/>
+				</ShowOnMouseOver>
+				<Label Anchor="C,B" Offset="0,-13" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_LABEL_HOME"/>
+			</Button>
+			<Button ID="SaveButton" Anchor="L,T" Offset="120,0" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="80,0" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_SAVE_BUTTON_HELP">
+				<ShowOnMouseOver>
+					<Image Anchor="C,C" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="80,40"/>
+				</ShowOnMouseOver>
+				<Label Anchor="C,B" Offset="0,-13" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_LABEL_SAVE"/>
+			</Button>
+			<Button ID="ReloadButton" Anchor="L,T" Offset="176,0" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="120,0" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_RELOAD_BUTTON_HELP">
+				<ShowOnMouseOver>
+					<Image Anchor="C,C" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="120,40"/>
+				</ShowOnMouseOver>
+				<Label Anchor="C,B" Offset="0,-13" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_LABEL_RELOAD"/>
+			</Button>
+			<Button ID="CloseButton" Anchor="L,T" Offset="232,0" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="160,0" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_CLOSE_BUTTON_HELP">
+				<ShowOnMouseOver>
+					<Image Anchor="C,C" Size="40,40" Texture="Art/IgrTopIcons.dds" TextureOffset="160,40"/>
+				</ShowOnMouseOver>
+				<Label Anchor="C,B" Offset="0,-13" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_LABEL_CLOSE"/>
+			</Button>
+			</Container>
+
+			<!-- Tile summary -->
+			<Grid ID="TileCard" Anchor="L,T" Offset="0,64" Size="440,54" Style="GridBlack8" Color="255,255,255,170">
+				<Label ID="TileCaption" Anchor="R,T" Offset="10,7" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" Color0="190,190,170,255" String=""/>
+				<Label ID="TileTitle" Anchor="L,T" Offset="10,6" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Label ID="TileDetails" Anchor="L,T" Offset="10,29" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+			</Grid>
+
+			<!-- What is in the hand, and what the mouse does now -->
+			<Container ID="HandBar" Anchor="L,T" Offset="0,120" Size="440,58">
+				<Button ID="HandSlot" Anchor="L,C" Size="58,58" ToolTip="TXT_KEY_IGR_HAND_TIP">
+					<Grid Anchor="C,C" Size="58,58" Style="GridBlack8"/>
+					<Image ID="HandIcon" Anchor="C,C" Size="52,52" Texture="Art\IgrNone64.dds" Hidden="1"/>
+					<Grid ID="HandFrame" Anchor="C,C" Size="58,58" Style="Grid9FrameGold" Hidden="1"/>
+				</Button>
+				<Label ID="HandName" Anchor="L,T" Offset="66,2" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Label ID="Result" Anchor="R,T" Offset="92,4" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Label ID="Hint" Anchor="L,T" Offset="66,24" WrapWidth="260" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+				<Container ID="UndoButtons" Anchor="R,C" Size="84,58">
+					<GridButton ID="UndoButton" Anchor="L,T" Offset="0,1" Size="84,26" Style="SmallButton" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_UNDO_TIP">
+						<Label ID="UndoLabel" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_UNDO"/>
+					</GridButton>
+					<GridButton ID="RedoButton" Anchor="L,B" Offset="0,1" Size="84,26" Style="SmallButton" StateOffsetIncrement="0,0" ToolTip="TXT_KEY_IGR_REDO_TIP">
+						<Label ID="RedoLabel" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_REDO"/>
+					</GridButton>
+				</Container>
+			</Container>
+
+			<!-- Search. Filters and tools of the tabs use the same line. -->
+			<Container ID="SearchArea" Anchor="R,T" Offset="0,124" Size="190,30">
+				<Grid Anchor="L,C" Size="190,30" Style="GridBlack8"/>
+				<Label ID="SearchHint" Anchor="L,C" Offset="12,0" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="TXT_KEY_IGR_SEARCH"/>
+				<EditBox ID="SearchBox" Anchor="L,C" Offset="12,0" Size="146,22" Font="TwCenMT18" FontStyle="Shadow" EditMode="1" CallOnChar="1" MaxLength="30"/>
+				<TextButton ID="ClearSearch" Anchor="R,C" Offset="10,0" Font="TwCenMT18" NormalState="Beige_Black" MouseOver="White_Black" ButtonDown="Beige_Black_Alpha" String="x" ToolTip="TXT_KEY_IGR_CLEAR_SEARCH" Hidden="1"/>
+			</Container>
+			<Container ID="FilterList" Anchor="L,T" Offset="0,126" Size="300,30"/>
+
+			<!-- Tabs -->
+			<Container ID="Panels" Anchor="L,T" Offset="0,124" Size="440,600">
+				<LuaContext FileName="IGR_PlayerSelection"	ID="PlayerSelection"/>
+				<LuaContext FileName="IGR_TerrainPanel"		ID="TerrainPanel"/>
+				<LuaContext FileName="IGR_CitiesPanel"		ID="CitiesPanel"/>
+				<LuaContext FileName="IGR_UnitsPanel"		ID="UnitsPanel"/>
+				<LuaContext FileName="IGR_PlayersPanel"		ID="PlayersPanel"/>
+				<LuaContext FileName="IGR_TechsPanel"		ID="TechsPanel"/>
+				<LuaContext FileName="IGR_PoliciesPanel"	ID="PoliciesPanel"/>
+				<LuaContext FileName="IGR_OptionsPanel"		ID="OptionsPanel"/>
+			</Container>
+
+		</Container>
+	</Box>
+</Context>

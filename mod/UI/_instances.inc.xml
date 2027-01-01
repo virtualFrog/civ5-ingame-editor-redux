@@ -1,0 +1,42 @@
+	<Instance Name="SectionInstance">
+		<Container ID="Root" Anchor="L,T" Size="100,56">
+			<Box ID="Line" Anchor="L,T" Offset="0,-3" Size="608,1" Color="230,200,130,70"/>
+			<Button ID="FoldButton" Anchor="L,T" Offset="0,1" Size="106,27" ToolTip="TXT_KEY_IGR_FOLD_TIP">
+				<ShowOnMouseOver>
+					<Grid ID="FoldHover" Anchor="L,T" Size="106,27" Style="Grid9Highlight8" Color="255,255,255,140"/>
+				</ShowOnMouseOver>
+			</Button>
+			<Label ID="Title" Anchor="L,T" Offset="2,5" WrapWidth="106" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+			<Label ID="Count" Anchor="L,T" Offset="2,24" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" Color0="190,190,170,255" String=""/>
+			<GridButton ID="ExtraButton" Anchor="L,T" Offset="0,30" Size="104,24" Style="SmallButton" StateOffsetIncrement="0,0" Hidden="1">
+				<Label ID="ExtraLabel" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+			</GridButton>
+		</Container>
+	</Instance>
+
+	<Instance Name="TileInstance">
+		<Button ID="Button" Anchor="L,T" Size="56,56" ToolTipType="IGR_ToolTip">
+			<ShowOnMouseOver>
+				<Grid ID="Hover" Anchor="L,T" Size="56,56" Style="Grid9Highlight8" Color="255,255,255,200"/>
+			</ShowOnMouseOver>
+			<Container Anchor="L,T" Size="56,56">
+				<Image ID="Icon" Anchor="C,C" Size="52,52" Texture="Art\IgrNone64.dds"/>
+				<Label ID="Slot" Anchor="L,T" Offset="4,1" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Stroke" String=""/>
+				<Image ID="Owned" Anchor="R,T" Offset="1,1" Size="20,20" Texture="Art\IgrCheckmark.dds" Hidden="1"/>
+				<Label ID="Amount" Anchor="R,B" Offset="4,2" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Stroke" String=""/>
+			</Container>
+			<Label ID="NameLabel" Anchor="L,C" Offset="57,0" WrapWidth="66" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String="" Hidden="1"/>
+			<Grid ID="SelectionFrame" Anchor="L,T" Size="56,56" Style="Grid9FrameGold" Hidden="1"/>
+		</Button>
+	</Instance>
+
+	<Instance Name="ActionInstance">
+		<GridButton ID="Button" Anchor="L,T" Size="200,26" Style="SmallButton" StateOffsetIncrement="0,0">
+			<Grid ID="Selected" Anchor="C,C" Size="200,26" Style="GridBlue8" Color="255,255,255,220" LSize="8,10" CSize="28,10" RSize="8,10" Hidden="1"/>
+			<Label ID="Label" Anchor="C,C" Offset="0,-1" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+		</GridButton>
+	</Instance>
+
+	<Instance Name="TextInstance">
+		<Label ID="Text" Anchor="L,T" WrapWidth="600" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+	</Instance>

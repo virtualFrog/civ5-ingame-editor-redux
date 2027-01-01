@@ -1,0 +1,171 @@
+# New texts: key | English | German. build.ps1 adds them to all languages (English where there is no translation).
+SEARCH|Search|Suchen
+CLEAR_SEARCH|Clear the search|Suche löschen
+NO_MATCH|Nothing found in this tab. A number on a tool at the left shows matches in that tab.|In diesem Bereich nichts gefunden. Eine Zahl an einem Werkzeug links zeigt Treffer dort.
+FAVORITE_TIP|[COLOR_LIGHT_GREY]Click: take it in your hand.[NEWLINE]Right-click: keep it on the quick keys 1-9, or let it go.[ENDCOLOR]|[COLOR_LIGHT_GREY]Klick: in die Hand nehmen.[NEWLINE]Rechtsklick: auf den Schnelltasten 1-9 behalten oder lösen.[ENDCOLOR]
+FOLD_TIP|Click to fold or unfold this section.|Klicken, um diesen Abschnitt ein- oder auszuklappen.
+REALLY|Click again to confirm|Zum Bestätigen erneut klicken
+OPTIONS|Options|Optionen
+COLLAPSE|Hide|Schmal
+EXPAND|Show|Breit
+COLLAPSE_TIP|Fold the sidebar away to see more of the map.|Seitenleiste einklappen, um mehr von der Karte zu sehen.
+ON|on|an
+OFF|off|aus
+UNDO|Undo|Zurück
+REDO|Redo|Erneut
+UNDO_TIP|Undo the last terrain change (Ctrl + Z)|Letzte Geländeänderung rückgängig machen (Strg + Z)
+REDO_TIP|Redo the terrain change (Ctrl + Y)|Geländeänderung wiederholen (Strg + Y)
+TOOL_TERRAIN|Terrain|Gelände
+TOOL_CITIES|Cities: found, choose, change, buildings|Städte: gründen, auswählen, ändern, Gebäude
+TOOL_UNITS|Units: place new ones, change those on the map|Einheiten: neue platzieren, vorhandene ändern
+TOOL_PLAYERS|Empire: gold, gifts, religion, diplomacy|Reich: Gold, Geschenke, Religion, Diplomatie
+TOOL_TECHS|Technologies|Technologien
+TOOL_POLICIES|Social policies|Sozialpolitiken
+HINT_CITIES|Click a city below or on the map to change it. Or found a new one.|Unten oder auf der Karte eine Stadt anklicken, um sie zu ändern. Oder eine neue gründen.
+HINT_PLAYERS|Every click takes effect at once. The button above changes the civilization.|Jeder Klick wirkt sofort. Die Schaltfläche oben wechselt die Zivilisation.
+HINT_TECHS|Click to learn or forget. Shift + click: with everything it needs.|Klicken: lernen oder vergessen. Umschalt + Klick: mit allen Voraussetzungen.
+HINT_POLICIES|Click to adopt or remove. A closed branch is opened as well.|Klicken: einführen oder entfernen. Ein geschlossener Zweig wird geöffnet.
+HINT_CHOOSE_PLAYER|All tabs then change this civilization.|Alle Bereiche ändern dann diese Zivilisation.
+HINT_OPTIONS|They apply to all games.|Sie gelten für alle Spiele.
+NO_TILE|Point at the map to see what is on a tile|Auf die Karte zeigen, um zu sehen, was auf einem Feld ist
+SELECTED_TILE|Selected|Ausgewählt
+UNIT_COUNT|Units: {1_Num}|Einheiten: {1_Num}
+BRUSH|Brush|Pinsel
+BRUSH_TIP|Number of tiles that are painted at once|Anzahl der Felder, die auf einmal bemalt werden
+FEATURES|Features|Merkmale
+NATURAL_WONDERS|Natural wonders|Naturwunder
+BONUS_RESOURCES|Bonus resources|Bonusressourcen
+LUXURY_RESOURCES|Luxury resources|Luxusressourcen
+STRATEGIC_RESOURCES|Strategic resources|Strategische Ressourcen
+SPECIAL_IMPROVEMENTS|Great people and special|Grosse Persönlichkeiten und Besonderes
+ROUTES|Roads|Strassen
+RIVERS|Rivers|Flüsse
+RIVER_HELP|Click an edge of the tile to add, turn around or remove a river.|Auf eine Kante des Feldes klicken, um einen Fluss hinzuzufügen, umzukehren oder zu entfernen.
+OWNERSHIP|Ownership|Besitz
+EXPLORATION|Exploration|Erkundung
+ART_STYLE|Landscape style|Landschaftsstil
+CITY_ON_TILE|City tile: water, features, improvements and ownership stay as they are.|Stadtfeld: Wasser, Merkmale, Modernisierungen und Besitz bleiben, wie sie sind.
+NOT_ON_CITY|That cannot be placed on a city.|Das kann nicht auf einer Stadt platziert werden.
+NOT_ON_TILE|That cannot be placed on this tile.|Das kann nicht auf diesem Feld platziert werden.
+UNITS_HERE|Units on this tile|Einheiten auf diesem Feld
+CITY|City|Stadt
+CITY_STATUS|Status of the city|Status der Stadt
+CITY_NAME_TIP|Name of the city. Press Enter to apply.|Name der Stadt. Mit Eingabe übernehmen.
+RELIGION|Religion|Religion
+BUILDINGS|Buildings|Gebäude
+WONDERS|Wonders|Wunder
+NATIONAL_WONDERS|National wonders|Nationalwunder
+BUILDING_TIP|[COLOR_LIGHT_GREY]Click to add or remove.[NEWLINE]Shift + click adds one more. Shift + right-click removes all.[NEWLINE]Hold Ctrl as well for free copies.[NEWLINE]Right-click to pin to the quick slots (keys 1-9) or to release it.[ENDCOLOR]|[COLOR_LIGHT_GREY]Klicken zum Hinzufügen oder Entfernen.[NEWLINE]Umschalt + Klick fügt eines hinzu. Umschalt + Rechtsklick entfernt alle.[NEWLINE]Zusätzlich Strg halten für kostenlose Exemplare.[NEWLINE]Rechtsklick: an die Schnellplätze (Tasten 1-9) anheften oder lösen.[ENDCOLOR]
+KNOWN|Known|Bekannt
+MISSING|Missing|Fehlend
+ADOPTED|Adopted|Eingeführt
+LEARN_ALL|Learn all|Alle lernen
+ADOPT_BRANCH|Adopt|Einführen
+REMOVE_BRANCH|Remove|Entfernen
+CIVILIZATION|Civilization|Zivilisation
+CIVILIZATIONS|Civilizations|Zivilisationen
+CITY_STATES|City-states|Stadtstaaten
+TREASURY|Gold, culture and faith|Gold, Kultur und Glaube
+NEEDS_CAPITAL|This needs a capital. Found a city first.|Dafür braucht es eine Hauptstadt. Gründe zuerst eine Stadt.
+KEEP_PALACE|A civilization needs its palace. Add it to another city to move the capital.|Eine Zivilisation braucht ihren Palast. Füge ihn einer anderen Stadt hinzu, um die Hauptstadt zu verlegen.
+FOREIGN_UNITS|Units of another civilization are on this tile. Choose another one.|Auf diesem Feld stehen Einheiten einer anderen Zivilisation. Wähle ein anderes.
+CANNOT_KILL|No other civilization can take over. Turn off safe mode, or keep at least one other civilization.|Keine andere Zivilisation kann übernehmen. Schalte den sicheren Modus aus oder behalte mindestens eine andere Zivilisation.
+GIFTS|Gifts|Geschenke
+MAP|Map|Karte
+DIPLOMACY|Diplomacy|Diplomatie
+APPLY_TO_ALL|Apply to all|Auf alle anwenden
+ABOUT|About|Über
+CREDITS|Ingame Editor Redux, version {VERSION}. A new interface for Ingame Editor by DonQuiche and InGame Editor+ by N.Core and axatin.[NEWLINE][NEWLINE]Translations: Ne Ko Chan, Yche2990, al Qamar, Emerald Viper, Error404, Zodiak69, CJ_GOROH.[NEWLINE][NEWLINE]Free software under the GNU GPL v3.|Ingame Editor Redux, Version {VERSION}. Eine neue Oberfläche für Ingame Editor von DonQuiche und InGame Editor+ von N.Core und axatin.[NEWLINE][NEWLINE]Übersetzungen: Ne Ko Chan, Yche2990, al Qamar, Emerald Viper, Error404, Zodiak69, CJ_GOROH.[NEWLINE][NEWLINE]Freie Software unter der GNU GPL v3.
+QUICK|Quick keys|Schnelltasten
+SLOTS_FULL|All quick slots are pinned. Right-click one of them to release it.|Alle Schnellplätze sind angeheftet. Löse einen davon mit einem Rechtsklick.
+HAND_TIP|What you choose from the lists goes into your hand. A right-click on the map puts it there. Click here to empty your hand.|Was du in den Listen auswählst, kommt in die Hand. Ein Rechtsklick auf die Karte platziert es. Klicken, um die Hand zu leeren.
+HINT_EDIT|Click an icon to take it, then right-click the map. Or left-click a tile to see and change what is there.|Auf ein Symbol klicken, dann Rechtsklick auf die Karte. Oder Linksklick auf ein Feld, um es zu ändern.
+HINT_PAINT|Right-click or drag: place it. Left-click: choose a tile. Ctrl + click: copy from the map.|Rechtsklick oder Ziehen: platzieren. Linksklick: Feld wählen. Strg + Klick: von der Karte kopieren.
+HINT_TILE|A tile is chosen: every icon you click changes it. Left-click it again to let go.|Ein Feld ist gewählt: Jedes Symbol ändert es. Erneuter Linksklick darauf hebt die Auswahl auf.
+HINT_UNITS|Right-click: place it. Left-click: choose a tile. Ctrl + click: copy a unit from the map.|Rechtsklick: platzieren. Linksklick: Feld wählen. Strg + Klick: Einheit von der Karte kopieren.
+HINT_PICK_UNIT|Click a unit below to take it, then right-click the map. Or left-click a unit on the map to change it.|Unten eine Einheit nehmen, dann Rechtsklick auf die Karte. Oder Linksklick auf eine Einheit der Karte.
+SHOW_NAMES|Names beside the icons|Namen neben den Symbolen
+SHOW_NAMES_HELP|Shows the name of every item. The lists get longer.|Zeigt den Namen jedes Elements. Die Listen werden länger.
+SHOW_UNIQUES|Units and buildings of other civilizations|Einheiten und Gebäude anderer Zivilisationen
+SHOW_UNIQUES_HELP|Also lists what only other civilizations can normally have. A search always finds them.|Zeigt auch, was sonst nur andere Zivilisationen haben. Die Suche findet sie immer.
+LEVEL|Level of new units|Stufe neuer Einheiten
+GREAT_PEOPLE|Great people|Grosse Persönlichkeiten
+SPACESHIP|Spaceship|Raumschiff
+SHORT_TERRAIN|Terrain|Gelände
+SHORT_CITIES|Cities|Städte
+SHORT_UNITS|Units|Einheiten
+SHORT_PLAYERS|Empire|Reich
+SHORT_TECHS|Techs|Technik
+SHORT_POLICIES|Policies|Politik
+LABEL_GLANCE|Reveal|Karte
+LABEL_HOME|Capital|Hauptst.
+LABEL_SAVE|Save|Sichern
+LABEL_RELOAD|Reload|Neu laden
+LABEL_CLOSE|Close|Fertig
+CLICK_TO_CHANGE|{1_Name} (click to change)|{1_Name} (klicken zum Wechseln)
+TARGET_PLAYERS|You are changing: {1_Name}|Geändert wird: {1_Name}
+TARGET_TECHS|Technologies of {1_Name}|Technologien von {1_Name}
+TARGET_POLICIES|Social policies of {1_Name}|Sozialpolitiken von {1_Name}
+CHOOSE_PLAYER|Choose a civilization|Zivilisation auswählen
+IN_HAND|In your hand: {1_Name}|In der Hand: {1_Name}
+HAND_EMPTY|Your hand is empty|Die Hand ist leer
+HINT_REMOVE_UNITS|Right-click a tile: removes the unit on top. This cannot be undone.|Rechtsklick auf ein Feld: entfernt die oberste Einheit. Das lässt sich nicht zurücknehmen.
+HINT_MOVE_UNIT|Right-click: move the unit there. Esc: cancel.|Rechtsklick: Einheit dorthin versetzen. Esc: abbrechen.
+HINT_CITY|A city is chosen: every click below changes it. Left-click another city to go on.|Eine Stadt ist gewählt: Jeder Klick unten ändert sie. Linksklick auf eine andere Stadt wechselt.
+HINT_NEW_CITY|Right-click the map: found a city for {1_Name}. Hold Shift for several. Esc: cancel.|Rechtsklick auf die Karte: Stadt für {1_Name} gründen. Umschalt halten für mehrere. Esc: abbrechen.
+RESULT_TILES|{1_Name}: {2_Num} changed|{1_Name}: {2_Num} geändert
+RESULT_UNDONE|Undone|Zurückgenommen
+RESULT_REDONE|Done again|Wiederholt
+RESULT_PLACED|{1_Name} placed|{1_Name} platziert
+RESULT_REMOVED|{1_Name} removed|{1_Name} entfernt
+RESULT_NO_UNIT|No unit here|Keine Einheit hier
+RESULT_MOVED|Unit moved|Einheit versetzt
+RESULT_FOUNDED|{1_Name} founded|{1_Name} gegründet
+NEW_CITY|New city|Neue Stadt
+FOUND_ON_MAP|Place on the map|Auf der Karte
+FOUND_ON_MAP_HELP|Takes a new city in your hand. Right-click the map to found it.|Nimmt eine neue Stadt in die Hand. Rechtsklick auf die Karte gründet sie.
+FOUND_HERE|On the chosen tile|Auf dem Feld
+FOUND_HERE_HELP|Founds a city on the tile that is selected.|Gründet eine Stadt auf dem ausgewählten Feld.
+FOUND_SETTLER|With your settler|Mit dem Siedler
+FOUND_SETTLER_HELP|Founds a city where your settler stands. The settler is used up.|Gründet eine Stadt, wo dein Siedler steht. Der Siedler wird verbraucht.
+FOUND_NO_SETTLER|There is no settler on a suitable tile.|Es gibt keinen Siedler auf einem geeigneten Feld.
+FOUND_NEEDS_TILE|Left-click a tile on the map first.|Zuerst Linksklick auf ein Feld der Karte.
+FOUND_NEEDS_LAND|A city needs land that is no mountain or natural wonder.|Eine Stadt braucht Land ohne Berg oder Naturwunder.
+FOUND_HAS_CITY|There already is a city on this tile.|Auf diesem Feld ist schon eine Stadt.
+BARBARIAN_CITY|Barbarians cannot have cities. Choose another civilization at the top.|Barbaren können keine Städte haben. Wähle oben eine andere Zivilisation.
+CITIES_OF|Cities of {1_Name}|Städte von {1_Name}
+NO_CITIES|None yet. Found the first one with the buttons above.|Noch keine. Gründe die erste mit den Schaltflächen oben.
+OTHER_CITIES|Other cities you know|Andere bekannte Städte
+CITY_BUTTON_HELP|Click to go there and change this city.|Klicken, um dorthin zu gehen und die Stadt zu ändern.
+ALL_CITIES|All cities|Alle Städte
+ALL_CITIES_HELP|Back to the list of all cities, and to founding new ones.|Zurück zur Liste aller Städte und zum Gründen neuer.
+NEXT_CITY|Next city|Nächste Stadt
+NEXT_CITY_HELP|Goes to the next city of {1_Name}.|Geht zur nächsten Stadt von {1_Name}.
+TAKE_CITY|Take for {1_Name}|An {1_Name}
+TAKE_CITY_HELP|The city changes hands: from {1_Name} to {2_Name}.|Die Stadt wechselt den Besitzer: von {1_Name} zu {2_Name}.
+LAST_CITY|This is the last city of a civilization that you play. Without it the game would be over.|Das ist die letzte Stadt einer Zivilisation, die du spielst. Ohne sie wäre das Spiel vorbei.
+BUILDINGS_NEED_CITY|Choose or found a city first.|Wähle oder gründe zuerst eine Stadt.
+BUILDINGS_INTRO|Choose or found a city, then click these to add or remove them.|Eine Stadt auswählen oder gründen, dann hier klicken, um sie hinzuzufügen oder zu entfernen.
+UNITS_CHOOSE_TILE|Left-click a unit on the map to heal, promote, move or delete it here.|Linksklick auf eine Einheit der Karte, um sie hier zu heilen, zu befördern, zu versetzen oder zu löschen.
+NO_UNITS_HERE|No units on this tile. Take one from the list below and right-click to place it.|Keine Einheiten auf diesem Feld. Nimm unten eine und platziere sie mit einem Rechtsklick.
+MOVE_UNIT_TIP|Click, then right-click the map to move this unit there.|Klicken, dann Rechtsklick auf die Karte, um die Einheit dorthin zu versetzen.
+REMOVE_UNITS|Remove units|Einheiten entfernen
+REMOVE_UNITS_HELP|Right-click a tile to remove the unit on top.|Rechtsklick auf ein Feld entfernt die oberste Einheit.
+RELIGIOUS_UNITS_WHEN|They appear here once one of your cities follows a religion.|Sie erscheinen, sobald eine deiner Städte einer Religion folgt.
+QUICK_EMPTY|What you use appears here and gets a key from 1 to 9 for use over the map. Right-click any icon to keep it here.|Was du verwendest, erscheint hier mit einer Taste von 1 bis 9, die über der Karte gilt. Rechtsklick auf ein Symbol behält es hier.
+TECH_TIP|[COLOR_LIGHT_GREY]Click: learn or forget.[NEWLINE]Shift + click: with everything it needs.[ENDCOLOR]|[COLOR_LIGHT_GREY]Klick: lernen oder vergessen.[NEWLINE]Umschalt + Klick: mit allen Voraussetzungen.[ENDCOLOR]
+POLICY_TIP|[COLOR_LIGHT_GREY]Click: adopt or remove.[ENDCOLOR]|[COLOR_LIGHT_GREY]Klick: einführen oder entfernen.[ENDCOLOR]
+NOT_NORMAL|[COLOR_YELLOW]Normally not possible here. A click does it anyway.[ENDCOLOR]|[COLOR_YELLOW]Hier sonst nicht möglich. Ein Klick macht es trotzdem.[ENDCOLOR]
+TECH_NOT_YET|[COLOR_YELLOW]Something it needs is still missing. A click learns it anyway.[ENDCOLOR]|[COLOR_YELLOW]Eine Voraussetzung fehlt noch. Ein Klick lernt sie trotzdem.[ENDCOLOR]
+POLICY_CLOSED|[COLOR_YELLOW]Its branch is closed. A click opens it as well.[ENDCOLOR]|[COLOR_YELLOW]Der Zweig ist geschlossen. Ein Klick öffnet ihn mit.[ENDCOLOR]
+NO_POLICIES|City-states and barbarians have no social policies. Choose another civilization at the top.|Stadtstaaten und Barbaren haben keine Sozialpolitiken. Wähle oben eine andere Zivilisation.
+NO_DIPLOMACY|Barbarians have no diplomacy. Choose another civilization at the top.|Barbaren kennen keine Diplomatie. Wähle oben eine andere Zivilisation.
+LAND_NEEDS_CITY|Land belongs to a city. Found a city first.|Land gehört zu einer Stadt. Gründe zuerst eine.
+SURE|Really?|Wirklich?
+APPLY_TO_ALL_MAJORS|Does this with every civilization in this row.|Macht das mit jeder Zivilisation in dieser Reihe.
+APPLY_TO_ALL_MINORS|Does this with every city-state in this row.|Macht das mit jedem Stadtstaat in dieser Reihe.
+AT_WAR|[COLOR_NEGATIVE_TEXT]At war[ENDCOLOR]|[COLOR_NEGATIVE_TEXT]Im Krieg[ENDCOLOR]
+AT_PEACE|At peace|Im Frieden
+NOT_MET|Not met|Unbekannt
+SAME_TEAM|Same team|Im Team
+BARBARIANS|Barbarians|Barbaren

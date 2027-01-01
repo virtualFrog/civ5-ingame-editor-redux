@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Released under GPLv3 -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT14" FontStyle="Shadow" ConsumeMouse="0" >
+
+	<ToolTipType Name="IGR_ToolTip" >
+		<Grid ID="Frame" Offset="20,-30" Size="250,50" Style="GridBlack8" Color="White,200" Padding="8,0">
+			<Stack ID="OuterStack" StackGrowth="Bottom" Padding="0">
+				<Stack ID="InnerStack" Anchor="L,T" Size="100,60" Offset="0,-3" StackGrowth="Right" >
+					<Image ID="Image" Anchor="L,C" Size="64,64" Disabled="1" />
+					<Stack ID="InnerMostStack" Anchor="L,C" StackGrowth="Bottom" Size="20,60" Offset="0,-3">
+						<Label ID="SmallLabel" Anchor="L,C" Offset="0,0" ColorSet="Beige_Black_Alpha" Font="TwCenMT16" FontStyle="Shadow"/>
+						<Label ID="LargeLabel" Anchor="L,T" Offset="0,10" ColorSet="Beige_Black_Alpha" Font="TwCenMT16" FontStyle="Shadow"/>
+					</Stack>
+				</Stack>
+				<Label Offset="13,10" ID="Help" WrapWidth="300" />
+				<Label Offset="13,0" ID="Note" WrapWidth="300"/>
+			</Stack>
+		</Grid>
+	</ToolTipType>
+
+	<!-- Body -->
+	<Container ID="Container" Anchor="C,C" Size="F,F" Offset="0,0" Padding="0,0" Hidden="true" >
+		<!-- Copies of the game's own interface that react to edits -->
+		<LuaContext FileName="IGR_StrategicMap"				ID="StrategicMap"/>
+		<LuaContext FileName="IGR_Overlay"					ID="Overlay"/>
+		<LuaContext FileName="IGR_CityBanner"				ID="CityBanner"/>
+
+		<!-- Tells whether the mouse is over the map -->
+		<Button Size="F,F" ID="Background" Disabled="1" ConsumeMouseOver="0" Hidden="0"/>
+
+		<LuaContext FileName="IGR_MiniMap"					ID="MiniMap"/>
+		<LuaContext FileName="IGR_NotificationPanel"		ID="NotificationPanel"/>
+
+		<LuaContext FileName="IGR_Sidebar"					ID="Sidebar"/>
+
+		<!-- Popups -->
+		<Container Size="F,F" ID="BulkUI_Over">
+			<LuaContext FileName="IGR_AlertStack"					ID="AlertStack" />
+			<LuaContext FileName="IGR_ProductionPopup"				ID="ProductionPopup" Hidden="1"/>
+			<LuaContext FileName="IGR_ConfirmPopup"					ID="ConfirmPopup" Hidden="1"/>
+			<LuaContext FileName="IGR_ChooseReligionPopup"			ID="ChooseReligionPopup" Hidden="1"/>
+			<LuaContext FileName="IGR_ChoosePantheonPopup"			ID="ChoosePantheonPopup" Hidden="1"/>
+			<LuaContext FileName="Assets/UI/InGame/TopPanel"		ID="TopPanel"/>
+			<LuaContext FileName="IGR_WonderPopup"					ID="WonderPopup" Hidden="1"/>
+		</Container>
+	</Container>
+
+	<!-- Main button -->
+	<TextButton ID="MainButton" Anchor="R,T" Offset="340,6" Font="TwCenMT20" NormalState="Beige_Black" MouseOver="White_Black" ButtonDown="Beige_Black_Alpha"
+				String="TXT_KEY_IGR_IGE" ToolTip="TXT_KEY_IGR_IGR_HELP"/>
+
+	<!-- Edge scrolling -->
+	<Container ID="ScreenEdgeScrolling" Size="F,F" >
+		<Button Anchor="C,T" Size="F,2" ID="ScrollTop" />
+		<Button Anchor="C,B" Size="F,2" ID="ScrollBottom" />
+		<Button Anchor="L,C" Size="2,F" ID="ScrollLeft" />
+		<Button Anchor="R,C" Size="2,F" ID="ScrollRight" />
+	</Container>
+</Context>

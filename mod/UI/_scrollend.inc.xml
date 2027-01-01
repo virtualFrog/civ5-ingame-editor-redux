@@ -1,0 +1,5 @@
+			</Container>
+			<ScrollBar ID="ScrollBar" Style="VertSlider" Anchor="R,T" AnchorSide="O,I" Offset="2,18" Length="564"/>
+			<UpButton ID="ScrollUp" Style="ScrollBarUp" Anchor="R,T" AnchorSide="O,I" Offset="2,0"/>
+			<DownButton ID="ScrollDown" Style="ScrollBarDown" Anchor="R,B" AnchorSide="O,I" Offset="2,0"/>
+		</ScrollPanel>

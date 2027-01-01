@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Released under GPL v3 -->
+<Context ColorSet="Beige_Black_Alpha" Font="TwCenMT14" FontStyle="Shadow" ConsumeMouse="0" >
+<!--@INSTANCES-->
+
+	<Container ID="Container" Anchor="L,T" Size="440,600" Hidden="1">
+
+<!--@SCROLL-->
+				<Container ID="TreasuryBlock" Anchor="L,T" Size="400,34" Hidden="1">
+					<Label Anchor="L,C" Offset="8,0" String="[ICON_GOLD]"/>
+				<Container Anchor="L,T" Offset="32,5" Size="96,24" ToolTip="TXT_KEY_IGR_AVAILABLE_GOLD">
+					<Grid Style="ScrollBar" Offset="18,0" Anchor="L,C" Size="60,18"/>
+					<EditBox ID="GoldEditBox" Offset="22,0" Anchor="L,C" Size="54,16" Font="TwCenMT16" EditMode="1" NumberInput="1" MaxLength="7"/>
+					<Button ID="GoldDown" Anchor="L,C" Style="ScrollBarLeft"/>
+					<Button ID="GoldUp" Anchor="R,C" Style="ScrollBarRight"/>
+				</Container>
+					<Label Anchor="L,C" Offset="136,0" String="[ICON_CULTURE]"/>
+				<Container Anchor="L,T" Offset="160,5" Size="96,24" ToolTip="TXT_KEY_IGR_CURRENT_CULTURE">
+					<Grid Style="ScrollBar" Offset="18,0" Anchor="L,C" Size="60,18"/>
+					<EditBox ID="CultureEditBox" Offset="22,0" Anchor="L,C" Size="54,16" Font="TwCenMT16" EditMode="1" NumberInput="1" MaxLength="7"/>
+					<Button ID="CultureDown" Anchor="L,C" Style="ScrollBarLeft"/>
+					<Button ID="CultureUp" Anchor="R,C" Style="ScrollBarRight"/>
+				</Container>
+					<Container ID="FaithArea" Anchor="L,T" Offset="264,0" Size="130,34">
+						<Label Anchor="L,C" Offset="0,0" String="[ICON_PEACE]"/>
+				<Container Anchor="L,T" Offset="24,5" Size="96,24" ToolTip="TXT_KEY_IGR_CURRENT_FAITH">
+					<Grid Style="ScrollBar" Offset="18,0" Anchor="L,C" Size="60,18"/>
+					<EditBox ID="FaithEditBox" Offset="22,0" Anchor="L,C" Size="54,16" Font="TwCenMT16" EditMode="1" NumberInput="1" MaxLength="7"/>
+					<Button ID="FaithDown" Anchor="L,C" Style="ScrollBarLeft"/>
+					<Button ID="FaithUp" Anchor="R,C" Style="ScrollBarRight"/>
+				</Container>
+					</Container>
+				</Container>
+<!--@SCROLLEND-->
+	</Container>
+</Context>
