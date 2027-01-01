@@ -21,7 +21,8 @@ $e=[LuaHost]::Run("$PSScriptRoot\harness.lua",@('MOD','GAME','WORK','TESTS','LAN
 if($e){"HARNESS: $e"}
 if(Test-Path "$Work\log.txt"){ Get-Content "$Work\log.txt" -Encoding utf8 }
 if(-not $NoPictures){
- foreach($f in @(Get-ChildItem "$game\Resource\DX9" -Filter *Textures.fpk | % FullName) + @(Get-ChildItem "$game\Assets\DLC" -Recurse -Filter *.fpk | % FullName)){ [Art]::AddArchive($f) }
+ # The last one wins, so the newest expansion comes after the base game
+ foreach($f in @(Get-ChildItem "$game\Resource\DX9" -Filter *Textures.fpk | % FullName) + @('UITextures','Expansion1UITextures','Expansion2UITextures','Upgrade1Textures' | % { "$game\Resource\DX9\$_.fpk" }) + @(Get-ChildItem "$game\Assets\DLC" -Recurse -Filter *.fpk | % FullName)){ [Art]::AddArchive($f) }
  [Art]::AddFolder("$game\Assets"); [Art]::AddFolder("$mod\Art")
  foreach($d in Get-ChildItem $Work -Filter *.draw | ? { $_.BaseName -like $Only }){ [Art]::Draw($d.FullName,"$Work\$($d.BaseName).png",$CropX,$Y) }
  "missing art: " + ([Art]::Missing -join ', ')
